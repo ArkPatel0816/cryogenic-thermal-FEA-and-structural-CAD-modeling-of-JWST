@@ -16,7 +16,9 @@ The following repository contains full, open-source 3D CAD files (`.STEP`, `.STL
 
 * **THERMAL EXAM CONDUCTED ON SIMSCALE:***
 
-<img width="564" height="522" alt="Screenshot 2026-07-31 at 10 44 16 PM" src="https://github.com/user-attachments/assets/10d4733c-ec43-4e84-9617-d36efcbc9b65" />
+<img width="228" height="168" alt="Screenshot 2026-09-10 at 10 03 50 PM" src="https://github.com/user-attachments/assets/03fddef6-a7f6-45b0-9e34-22273fecb589" />
+<img width="497" height="140" alt="Screenshot 2026-09-10 at 10 03 24 PM" src="https://github.com/user-attachments/assets/994a735f-db48-4397-a3ab-cc5ea0c917c5" />
+
 
 ---
 #### ARIANE 5
