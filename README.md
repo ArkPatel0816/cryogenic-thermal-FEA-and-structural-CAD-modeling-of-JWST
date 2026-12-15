@@ -1,4 +1,4 @@
-# James Webb Space Telescope (JWST) & Ariane 5 OnShape Sophomore Recreation
+# James Webb Space Telescope (JWST) & Ariane 5 OnShape Reverse-Engineered Recreation
 An assembled 3D CAD recreation and technical drafting package of the **James Webb Space Telescope (JWST)** and the **Ariane 5** launch vehicle. Designed and modeled using **OnShape** to analyze structural alignment and model basic mechanical systems.
 ---
 ## Project Overview
@@ -53,3 +53,7 @@ You can interact with the full 3D assembly directly in your browser:
 
 > ***Note: Components listed are subject to, but not limited to, the details provided above.***
 
+## Research Report: **FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials**
+* 13-page research manuscript utilizing the JWST as a functional testbed on a Finite Element Analysis (SimScale) to compare 4 candidate substrate materials: Diamond CVD, Titanium, Carbon Fiber Reinforced Polymer, and Beryllium, under uniform thermal loads.
+
+* **PDF File:** [Download the FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials Manuscript (.PDF)]()
