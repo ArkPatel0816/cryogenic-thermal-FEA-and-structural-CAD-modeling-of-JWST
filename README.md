@@ -36,7 +36,7 @@ The following repository contains full, open-source 3D CAD files (`.STEP`, `.STL
   * `.STEP` — Universal 3D format for CAD assemblies.
   * `.STL` — Optimized for 3D printing scale models.
   * `.PDF` — High-resolution technical engineering drawings.
-* **Project Scope:** ~20 session hours over the span of 2 days. Fully modeled, assembled, and constrained by Ark Patel.
+* **Project Scope:** ~CAD testbed scoped 20 session hours over the span of 2 days, which was fully modeled, assembled, and constrained by Ark Patel. FEA thermal analysis manuscript scoped about 3-4 months of experimentation, writing, editing, revising, and formatting. Total time not final or calculated in any way; only rough estimates.
 * **NOTE: Geometries and dimensions are reverse-engineered from official NASA/EVA photogrammetry. Discrepancies with the stated are acknowledged as data limitations at the time of creation. The stated is also applied regarding the accuracy of the thermal simulation.**
 
 # Interactive 3D Model & File Downloads
