@@ -14,7 +14,7 @@ The following repository contains full, open-source 3D CAD files (`.STEP`, `.STL
 * **Technical Drafting Suite:** Multi-sheet JWST orthographic drawings with numerous section views. Comes with an included exploded view and Bill of Materials (BOM).
 <img width="897" height="695" alt="Screenshot 2026-07-31 at 10 55 43 PM" src="https://github.com/user-attachments/assets/df57c0e4-b9d2-46ae-944f-b4f72305106e" />
 
-* **THERMAL EXAM CONDUCTED ON SIMSCALE:***
+* **THERMAL EXAM CONDUCTED ON SIMSCALE:**
 
 <img width="228" height="168" alt="Screenshot 2026-09-10 at 10 03 50 PM" src="https://github.com/user-attachments/assets/03fddef6-a7f6-45b0-9e34-22273fecb589" />
 <img width="497" height="140" alt="Screenshot 2026-09-10 at 10 03 24 PM" src="https://github.com/user-attachments/assets/994a735f-db48-4397-a3ab-cc5ea0c917c5" />
