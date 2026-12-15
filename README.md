@@ -56,4 +56,4 @@ You can interact with the full 3D assembly directly in your browser:
 ## Research Report: **FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials**
 * 13-page research manuscript utilizing the JWST as a functional testbed on a Finite Element Analysis (SimScale) to compare 4 candidate substrate materials: Diamond CVD, Titanium, Carbon Fiber Reinforced Polymer, and Beryllium, under uniform thermal loads.
 
-* **PDF File:** [Download the FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials Manuscript (.PDF)]()
+* **PDF File:** [Download the FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials Manuscript (.PDF)](https://github.com/ArkPatel0816/jwst-ariane5-sophomore-recreation/blob/main/FEA%20Thermal%20Analysis%20of%20Candidate%20Optical%20Mirror%20Substrate%20Materials.pdf)
