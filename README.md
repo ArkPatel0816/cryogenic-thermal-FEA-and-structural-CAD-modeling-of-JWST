@@ -1,5 +1,13 @@
 # Cryogenic Thermal FEA & Structural CAD Modeling of JWST
 An assembled 3D CAD recreation and technical drafting package of the **James Webb Space Telescope (JWST)** and the **Ariane 5** launch vehicle. Designed and modeled using **OnShape** to analyze structural alignment and model basic mechanical systems. See section at the end of the repository to see details regarding the FEA thermal simulation.
+
+## Research Report: **FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials**
+* 13-page research manuscript utilizing the JWST as a functional testbed on a Finite Element Analysis (SimScale) to compare 4 candidate substrate materials: Diamond CVD, Titanium, Carbon Fiber Reinforced Polymer, and Beryllium, under uniform thermal loads. **COMING SOON
+
+---
+* **Findings Summarized: [Excerpt]** Synthetic Diamond displayed the largest thermal gradient, an interesting phenomenon, while CFRP acted as a thermal bufferer with a notable thermal gradient. However, the high specific heat capacity of Beryllium (1825 J/(kg⋅K)) proved superior among the tested materials by providing foremost thermal buffering, which effectively limited temperature spikes. By validating Beryllium’s use in optical hardware such as the JWST, we confirmed that thermal diffusivity dictates transient thermal response and gradients. Thermal patterns associated with these findings are specific to this CAD model's geometry and translated mesh on SimScale; they do not prove, invent, or endorse anything related about the real JWST.
+
+* **PDF File:** [Download the FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials Manuscript (.PDF) **COMING SOON]()
 ---
 ## Project Overview
 The following repository contains full, open-source 3D CAD files (`.STEP`, `.STL`) and high-resolution 2D technical drawings (`.PDF`) for the JWST and Ariane 5 CAD models. More information is contained below.
@@ -13,8 +21,6 @@ The following repository contains full, open-source 3D CAD files (`.STEP`, `.STL
 
 * **Technical Drafting Suite:** Multi-sheet JWST orthographic drawings with numerous section views. Comes with an included exploded view and Bill of Materials (BOM).
 <img width="897" height="695" alt="Screenshot 2026-07-31 at 10 55 43 PM" src="https://github.com/user-attachments/assets/df57c0e4-b9d2-46ae-944f-b4f72305106e" />
-
-* **THERMAL EXAM CONDUCTED ON SIMSCALE:**
 
 * **BERYLLIUM OPTICAL MIRROR THERMAL EXAM CONDUCTED ON SIMSCALE:**
 <img width="228" height="168" alt="Screenshot 2026-09-10 at 10 03 50 PM" src="https://github.com/user-attachments/assets/03fddef6-a7f6-45b0-9e34-22273fecb589" />
@@ -53,11 +59,3 @@ You can interact with the full 3D assembly directly in your browser:
 * **Technical Drawings:** [View Orthographic PDF Drawings](https://github.com/ArkPatel0816/jwst-ariane5-sophomore-recreation/blob/main/JWST%20Ariane%205%20Drawings.pdf)
 
 > ***Note: Components listed are subject to, but not limited to, the details provided above.***
-
-## Research Report: **FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials**
-* 13-page research manuscript utilizing the JWST as a functional testbed on a Finite Element Analysis (SimScale) to compare 4 candidate substrate materials: Diamond CVD, Titanium, Carbon Fiber Reinforced Polymer, and Beryllium, under uniform thermal loads. **COMING SOON
-
----
-* **Findings Summarized: [Excerpt]** Synthetic Diamond displayed the largest thermal gradient, an interesting phenomenon, while CFRP acted as a thermal bufferer with a notable thermal gradient. However, the high specific heat capacity of Beryllium (1825 J/(kg⋅K)) proved superior among the tested materials by providing foremost thermal buffering, which effectively limited temperature spikes. By validating Beryllium’s use in optical hardware such as the JWST, we confirmed that thermal diffusivity dictates transient thermal response and gradients. Thermal patterns associated with these findings are specific to this CAD model's geometry and translated mesh on SimScale; they do not prove, invent, or endorse anything related about the real JWST.
-
-* **PDF File:** [Download the FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials Manuscript (.PDF) **COMING SOON]()
