@@ -54,9 +54,9 @@ You can interact with the full 3D assembly directly in your browser:
 
 **[View Interactive OnShape Model](https://cad.onshape.com/documents/cda00721462a87bd848d7c4c/w/2d7d3d2bc6ce42780dfa5b8d/e/b7c1ff30dcd9e67f688fc97c)**
 
-* **STEP File:** [Download JWST Assembly (.STEP)](https://github.com/ArkPatel0816/cryogenic-thermal-FEA-and-structural-CAD-modeling-of-JWST/blob/main/James%20Web%20Telescope%20Recreation.step)
+* **STEP File:** [Download JWST Assembly (.STEP)](https://github.com/ArkPatel0816/cryogenic-thermal-FEA-and-structural-CAD-modeling-of-JWST/blob/main/James%20Webb%20Telescope%20Recreation.step)
 * **STEP File:** [Download Ariane 5 Assembly (.STEP)](https://github.com/ArkPatel0816/cryogenic-thermal-FEA-and-structural-CAD-modeling-of-JWST/blob/main/Ariane%205%20Recreation.step)
-* **STL Files:** [Download 3D Printable JWST Model (.STL)](https://github.com/ArkPatel0816/cryogenic-thermal-FEA-and-structural-CAD-modeling-of-JWST/blob/main/James%20Web%20Telescope%20Recreation.stl)
+* **STL Files:** [Download 3D Printable JWST Model (.STL)](https://github.com/ArkPatel0816/cryogenic-thermal-FEA-and-structural-CAD-modeling-of-JWST/blob/main/James%20Webb%20Telescope%20Recreation.stl)
 * **STL Files:** [Download 3D Printable Ariane 5 Model (.STL)](https://github.com/ArkPatel0816/cryogenic-thermal-FEA-and-structural-CAD-modeling-of-JWST/blob/main/Ariane%205%20Recreation.stl)
 * **Technical Drawings:** [View Orthographic PDF Drawings](https://github.com/ArkPatel0816/cryogenic-thermal-FEA-and-structural-CAD-modeling-of-JWST/blob/main/JWST%20Ariane%205%20Drawings.pdf)
 
