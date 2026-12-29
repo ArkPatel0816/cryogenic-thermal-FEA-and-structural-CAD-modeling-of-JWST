@@ -4,11 +4,12 @@ An assembled 3D CAD recreation and technical drafting package of the **James Web
 ## Project Overview
 The following repository contains full, open-source 3D CAD files (`.STEP`, `.STL`) and high-resolution 2D technical drawings (`.PDF`) for the JWST and Ariane 5 CAD models. More information is contained below.
 ---
-### Key Features & Subsystems Modeled:
-#### JAMES WEBB SPACE TELESCOPE
- **BERYLLIUM OPTICAL MIRROR THERMAL EXAM CONDUCTED ON SIMSCALE:**
+ ## BERYLLIUM OPTICAL MIRROR THERMAL EXAM CONDUCTED ON SIMSCALE:
 <img width="228" height="168" alt="Screenshot 2026-09-10 at 10 03 50 PM" src="https://github.com/user-attachments/assets/03fddef6-a7f6-45b0-9e34-22273fecb589" />
 <img width="497" height="140" alt="Screenshot 2026-09-10 at 10 03 24 PM" src="https://github.com/user-attachments/assets/994a735f-db48-4397-a3ab-cc5ea0c917c5" />
+---
+### Key Features & Subsystems Modeled:
+#### JAMES WEBB SPACE TELESCOPE
 * **Primary Mirror Segment Assembly:** 18 hexagonal beryllium mirror segments.
 * **5-Layer Sunshield & Spacecraft Bus:** Modeled using numerous constraints.
 * **Solar Array & Mirror Backplate:** Rough models of solar panels and supports.
