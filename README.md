@@ -8,9 +8,11 @@ An assembled 3D CAD recreation and technical drafting package of the **James Web
 * **Findings Summarized: [Excerpt]** Synthetic Diamond displayed the largest thermal gradient, an interesting phenomenon, while CFRP acted as a thermal bufferer with a notable thermal gradient. However, the high specific heat capacity of Beryllium (1825 J/(kg⋅K)) proved superior among the tested materials by providing foremost thermal buffering, which effectively limited temperature spikes. By validating Beryllium’s use in optical hardware such as the JWST, we confirmed that thermal diffusivity dictates transient thermal response and gradients. Thermal patterns associated with these findings are specific to this CAD model's geometry and translated mesh on SimScale; they do not prove, invent, or endorse anything related about the real JWST.
 
 * **PDF File:** [Download the FEA Thermal Analysis of Candidate Optical Mirror Substrate Materials Manuscript (.PDF) **COMING SOON**]()
+
 ---
 ## Project Overview
 The following repository contains full, open-source 3D CAD files (`.STEP`, `.STL`) and high-resolution 2D technical drawings (`.PDF`) for the JWST and Ariane 5 CAD models. More information is contained below.
+
 ---
 ### Key Features & Subsystems Modeled:
 #### JAMES WEBB SPACE TELESCOPE
